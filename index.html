@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lee & Mock IP - 한국 최대 규모의 지식재산권 전문 법률사무소">
+    <meta name="keywords" content="특허, 상표, 저작권, 디자인, 지식재산권, 법률사무소">
+    <title>Lee & Mock IP - Global Intellectual Property Law Firm</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+            background: #ffffff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e8e8e8;
+            padding: 12px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        nav .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .logo {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1a3a52;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0;
+            font-family: 'Times New Roman', Georgia, serif;
+        }
+
+        .logo .vertical {
+            color: #b8956a;
+            font-weight: 300;
+            margin: 0 4px;
+            font-size: 16px;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            font-size: 13px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        nav a:hover {
+            color: #b8956a;
+        }
+
+        .lang-switcher {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            border-left: 1px solid #e0e0e0;
+            padding-left: 30px;
+        }
+
+        .lang-btn {
+            background: none;
+            border: none;
+            font-size: 12px;
+            font-weight: 600;
+            color: #666;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+            padding: 4px 8px;
+        }
+
+        .lang-btn.active {
+            color: #b8956a;
+        }
+
+        .lang-btn:hover {
+            color: #b8956a;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 60px;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 100%);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: rgba(184, 149, 106, 0.08);
+            border-radius: 50%;
+            top: -250px;
+            right: -150px;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: rgba(184, 149, 106, 0.06);
+            border-radius: 50%;
+            bottom: -100px;
+            left: -100px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+        }
+
+        .hero-logo {
+            font-size: 80px;
+            font-weight: 700;
+            color: white;
+            letter-spacing: 8px;
+            margin-bottom: 30px;
+            font-family: 'Times New Roman', Georgia, serif;
+        }
+
+        .hero-logo .vertical {
+            color: #b8956a;
+            font-weight: 300;
+            margin: 0 6px;
+            font-size: 70px;
+        }
+
+        .hero-tagline {
+            font-size: 16px;
+            color: rgba(184, 149, 106, 0.95);
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            letter-spacing: -0.5px;
+            line-height: 1.15;
+        }
+
+        .hero .highlight {
+            color: #b8956a;
+        }
+
+        .hero p {
+            font-size: 18px;
+            font-weight: 300;
+            margin-bottom: 45px;
+            color: #d8d8d8;
+            line-height: 1.7;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 14px 38px;
+            background: #b8956a;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            border: 2px solid #b8956a;
+            text-transform: uppercase;
+            font-size: 12px;
+            cursor: pointer;
+            border-radius: 2px;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: #b8956a;
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            color: white;
+            border-color: white;
+            margin-left: 15px;
+        }
+
+        .cta-button.secondary:hover {
+            background: white;
+            color: #1a3a52;
+        }
+
+        /* About Section */
+        .about {
+            padding: 100px 40px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 44px;
+            color: #1a3a52;
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: #b8956a;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 28px;
+            color: #1a3a52;
+            margin-bottom: 20px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .about-text p {
+            color: #666;
+            margin-bottom: 18px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .about-highlight {
+            background: #f5f5f5;
+            padding: 25px;
+            border-left: 4px solid #b8956a;
+            margin: 30px 0;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .about-stats {
+            margin-top: 35px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2열로 변경 */
+            gap: 25px;
+        }
+
+        .stat {
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 3px solid #b8956a;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            color: #b8956a;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        /* FUTURE-ORIENTED VISUAL CSS */
+        .about-visual.future-global {
+            /* 깊이감 있는 우주/네트워크 느낌의 그라데이션 */
+            background: 
+                radial-gradient(circle at 75% 25%, rgba(184, 149, 106, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 25% 75%, rgba(45, 90, 123, 0.4) 0%, transparent 60%),
+                linear-gradient(135deg, #0b1c2b 0%, #1a3a52 100%);
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* 미래지향적 그리드 애니메이션 */
+        .about-visual.future-global::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            transform: perspective(500px) rotateX(60deg);
+            animation: floatingGrid 20s linear infinite;
+            mask-image: radial-gradient(circle, black 30%, transparent 80%);
+            -webkit-mask-image: radial-gradient(circle, black 30%, transparent 80%);
+        }
+
+        /* 빛나는 점들 */
+        .about-visual.future-global::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(white 1px, transparent 1px);
+            background-size: 40px 40px;
+            opacity: 0.1;
+            animation: twinkle 4s infinite ease-in-out;
+        }
+
+        @keyframes floatingGrid {
+            0% { transform: perspective(500px) rotateX(60deg) translateY(0); }
+            100% { transform: perspective(500px) rotateX(60deg) translateY(50px); }
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.1; }
+            50% { opacity: 0.25; }
+        }
+
+        .network-caption {
+            color: #ffffff;
+            font-size: 20px;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            text-transform: uppercase;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .network-caption::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background: #b8956a;
+            margin: 15px auto 0;
+        }
+
+        .about-visual > div {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 100px 40px;
+            background: #fafafa;
+        }
+
+        .services-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 3px solid transparent;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            border-top-color: #b8956a;
+        }
+
+        .service-icon {
+            font-size: 40px;
+            color: #b8956a;
+            margin-bottom: 18px;
+            display: block;
+            font-weight: 700;
+        }
+
+        .service-card h3 {
+            font-size: 18px;
+            color: #1a3a52;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Expertise Section */
+        .expertise {
+            padding: 100px 40px;
+        }
+
+        .expertise-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .expertise-intro {
+            max-width: 750px;
+            margin-bottom: 60px;
+        }
+
+        .expertise-intro p {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+        }
+
+        .expertise-item {
+            padding: 30px;
+            border: 1px solid #e8e8e8;
+            border-left: 4px solid #b8956a;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .expertise-item:hover {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .expertise-item h4 {
+            color: #1a3a52;
+            font-size: 16px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .expertise-item p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 100px 40px;
+            background: #fafafa;
+        }
+
+        .team-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .team .section-title {
+            color: #1a3a52;
+        }
+
+        .search-container {
+            margin: 40px 0;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .search-input {
+            flex: 1;
+            max-width: 400px;
+            padding: 12px 16px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #b8956a;
+        }
+
+        .search-clear {
+            background: none;
+            border: none;
+            color: #999;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 8px;
+        }
+
+        .search-clear:hover {
+            color: #666;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .team-member {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: all 0.3s ease;
+        }
+
+        .team-member:hover {
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .member-avatar {
+            width: 100%;
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 100%);
+            border-radius: 4px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: 700;
+            color: rgba(184, 149, 106, 0.5);
+        }
+
+        .team-member h4 {
+            font-size: 16px;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1a3a52;
+        }
+
+        .team-member p {
+            font-size: 13px;
+            color: #b8956a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .team-member.hidden {
+            display: none;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 100px 40px;
+            background: linear-gradient(135deg, #1a3a52 0%, #2d5a7b 100%);
+            color: white;
+        }
+
+        .contact-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact .section-title::after {
+            background: #b8956a;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 50px;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            color: #b8956a;
+            font-size: 18px;
+            margin-bottom: 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-item {
+            margin-bottom: 35px;
+        }
+
+        .contact-item label {
+            display: block;
+            color: #b8956a;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .contact-item p {
+            color: #e8e8e8;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 13px 16px;
+            border: 1px solid rgba(184, 149, 106, 0.3);
+            font-family: inherit;
+            font-size: 14px;
+            background: rgba(255, 255, 255, 0.95);
+            transition: all 0.3s ease;
+            border-radius: 2px;
+            color: #333;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #b8956a;
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f2438;
+            color: #b0b0b0;
+            padding: 50px 40px;
+        }
+
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        .footer-logo {
+            font-size: 18px;
+            font-weight: 700;
+            color: #b8956a;
+            margin-bottom: 15px;
+        }
+
+        .footer-section h4 {
+            font-size: 12px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #b8956a;
+            font-weight: 600;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a,
+        .footer-section p {
+            color: #888;
+            text-decoration: none;
+            font-size: 12px;
+            display: block;
+            margin-bottom: 10px;
+            transition: color 0.3s ease;
+            line-height: 1.7;
+        }
+
+        .footer-section a:hover {
+            color: #b8956a;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(184, 149, 106, 0.2);
+            padding-top: 30px;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+            margin-top: 30px;
+            grid-column: 1 / -1;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 15px;
+            }
+
+            .lang-switcher {
+                padding-left: 15px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .services-grid,
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .cta-button.secondary {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+
+            .search-input {
+                max-width: 100%;
+            }
+        }
+
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-left">
+                <a href="#" class="logo">L<span class="vertical">|</span>M</a>
+                <ul id="nav-menu">
+                    <li><a href="#about" data-ko="About" data-en="About" data-ja="概要">About</a></li>
+                    <li><a href="#services" data-ko="Services" data-en="Services" data-ja="サービス">Services</a></li>
+                    <li><a href="#expertise" data-ko="Expertise" data-en="Expertise" data-ja="専門分野">Expertise</a></li>
+                    <li><a href="#team" data-ko="Team" data-en="Team" data-ja="チーム">Team</a></li>
+                    <li><a href="#contact" data-ko="Contact" data-en="Contact" data-ja="お問い合わせ">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="ko">KO</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ja">JP</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-logo">L<span class="vertical">|</span>M</div>
+            <div class="hero-tagline" data-ko="Lee & Mock IP" data-en="Lee & Mock IP" data-ja="Lee & Mock IP">Lee & Mock IP</div>
+            <h1 data-ko="한국 최대규모 지식재산권 전문 법률사무소" data-en="Korea's Leading Intellectual Property Law Firm" data-ja="韓国最大規模の知的財産法律事務所"><span class="highlight">40년</span>의 신뢰와 경험</h1>
+            <p data-ko="430명의 전문가, 210명 이상의 IP 변호사로 구성된 한국 최대 규모의 IP 법률사무소" data-en="Korea's largest IP law firm with 430+ professionals and 210+ IP attorneys" data-ja="430人以上の専門家、210人以上のIP弁護士で構成された韓国最大規模のIP法律事務所">1985년 설립 이래 430명의 전문가, 210명 이상의 IP 변호사로 구성된 한국 최대 규모의 IP 법률사무소</p>
+            <a href="#contact" class="cta-button" data-ko="상담 신청" data-en="Contact Us" data-ja="お問い合わせ">상담 신청</a>
+            <a href="#about" class="cta-button secondary" data-ko="자세히 알아보기" data-en="Learn More" data-ja="詳しく見る">자세히 알아보기</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title" data-ko="Lee & Mock IP 소개" data-en="About Lee & Mock IP" data-ja="Lee & Mock IPについて">About Lee & Mock IP</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <h3 data-ko="40년의 신뢰, 한국 최대 규모의 IP 법률사무소" data-en="40 Years of Trust, Korea's Largest IP Law Firm" data-ja="40年の信頼、韓国最大規模のIP法律事務所">40년의 신뢰, 한국 최대 규모의 IP 법률사무소</h3>
+                <p data-ko="1985년 설립 이후 40년간 축적한 신뢰와 실무 역량으로, 국내 및 국제 클라이언트들의 지식재산권 문제를 혁신적으로 해결해왔습니다." data-en="Since our establishment in 1985, we have accumulated 40 years of trust and expertise, solving intellectual property issues for domestic and international clients." data-ja="1985年の設立以来、40年にわたる信頼と実務能力で、国内外のクライアントの知的財産権問題を革新的に解決してきました。">1985년 설립 이후 40년간 축적한 신뢰와 실무 역량으로, 국내 및 국제 클라이언트들의 지식재산권 문제를 혁신적으로 해결해왔습니다.</p>
+                
+                <div class="about-highlight">
+                    <strong style="color: #1a3a52;" data-ko="한국 최대 규모 IP 법률사무소" data-en="Korea's Largest IP Law Firm" data-ja="韓国最大規模のIP法律事務所">한국 최대 규모 IP 법률사무소</strong><br>
+                    <span data-ko="430명 이상의 전문가와 210명 이상의 IP 변호사로 구성되어 있으며, 글로벌 표준의 기업 이미지를 갖춘 지식재산권 전문 법률사무소입니다." data-en="Composed of 430+ professionals and 210+ IP attorneys, we are a specialized intellectual property law firm with a global standard corporate image." data-ja="430人以上の専門家と210人以上のIP弁護士で構成され、グローバル標準の企業イメージを備えた知的財産権専門法律事務所です。">430명 이상의 전문가와 210명 이상의 IP 변호사로 구성되어 있으며, 글로벌 표준의 기업 이미지를 갖춘 지식재산권 전문 법률사무소입니다.</span>
+                </div>
+
+                <p data-ko="Fortune 500 기업부터 스타트업까지, 다양한 규모와 산업의 클라이언트를 대표하며 경험했던 노하우를 바탕으로 최적의 IP 전략을 수립합니다." data-en="From Fortune 500 companies to startups, we establish optimal IP strategies based on our expertise with clients of various sizes and industries." data-ja="Fortune 500企業からスタートアップまで、様々な規模と業界のクライアントを代表する経験に基づいて、最適なIP戦略を確立します。">Fortune 500 기업부터 스타트업까지, 다양한 규모와 산업의 클라이언트를 대표하며 경험했던 노하우를 바탕으로 최적의 IP 전략을 수립합니다.</p>
+
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">157</div>
+                        <div class="stat-label" data-ko="국가 활동" data-en="Countries Active" data-ja="国の活動">Countries Active</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">40+</div>
+                        <div class="stat-label" data-ko="년의 경험" data-en="Years of Experience" data-ja="年の経験">Years of Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">430+</div>
+                        <div class="stat-label" data-ko="전문가 인원" data-en="Professionals" data-ja="専門家">Professionals</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">210+</div>
+                        <div class="stat-label" data-ko="IP 변호사" data-en="IP Attorneys" data-ja="IP弁護士">IP Attorneys</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-visual future-global">
+                <span class="network-caption">Connecting Innovation Worldwide</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="services-container">
+            <h2 class="section-title" data-ko="서비스" data-en="Services" data-ja="サービス">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">P</span>
+                    <h3 data-ko="특허" data-en="Patent" data-ja="特許">Patent</h3>
+                    <p data-ko="특허 출원, 심사 대리, 무효심판, 분쟁 해결 및 포트폴리오 관리를 통한 전략적 IP 보호" data-en="Strategic IP protection through patent filing, examination, invalidity proceedings, dispute resolution and portfolio management" data-ja="特許出願、審査代理、無効審判、紛争解決およびポートフォリオ管理による戦略的なIP保護">특허 출원, 심사 대리, 무효심판, 분쟁 해결 및 포트폴리오 관리를 통한 전략적 IP 보호</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">T</span>
+                    <h3 data-ko="상표" data-en="Trademark" data-ja="商標">Trademark</h3>
+                    <p data-ko="국내외 상표 등록, 모니터링, 침해 대응, 라이센싱 및 국제 확장 전략" data-en="Domestic and international trademark registration, monitoring, infringement response, licensing and international expansion strategy" data-ja="国内外の商標登録、監視、侵害対応、ライセンシングおよび国際拡張戦略">국내외 상표 등록, 모니터링, 침해 대응, 라이센싱 및 국제 확장 전략</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">C</span>
+                    <h3 data-ko="저작권" data-en="Copyright" data-ja="著作権">Copyright</h3>
+                    <p data-ko="저작권 보호, 계약 검토, 라이센싱, 디지털 콘텐츠 관리 및 분쟁 해결" data-en="Copyright protection, contract review, licensing, digital content management and dispute resolution" data-ja="著作権保護、契約審査、ライセンシング、デジタルコンテンツ管理および紛争解決">저작권 보호, 계약 검토, 라이센싱, 디지털 콘텐츠 관리 및 분쟁 해결</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">D</span>
+                    <h3 data-ko="디자인" data-en="Design" data-ja="デザイン">Design</h3>
+                    <p data-ko="디자인권 등록, 외관 설계, 3D 디자인 보호 및 침해 대응" data-en="Design registration, appearance design, 3D design protection and infringement response" data-ja="デザイン登録、外観設計、3Dデザイン保護および侵害対応">디자인권 등록, 외관 설계, 3D 디자인 보호 및 침해 대응</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">Li</span>
+                    <h3 data-ko="라이센싱" data-en="Licensing" data-ja="ライセンシング">Licensing</h3>
+                    <p data-ko="기술 이전, 라이센싱 계약 협상, 로열티 관리 및 이용료 산정" data-en="Technology transfer, licensing contract negotiation, royalty management and fee calculation" data-ja="技術移転、ライセンス契約交渉、ロイヤルティ管理および料金計算">기술 이전, 라이센싱 계약 협상, 로열티 관리 및 이용료 산정</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">G</span>
+                    <h3 data-ko="글로벌 전략" data-en="Global Strategy" data-ja="グローバル戦略">Global Strategy</h3>
+                    <p data-ko="국제 IP 포트폴리오 전략, 해외 등록, PCT 출원 및 현지화 지원" data-en="International IP portfolio strategy, overseas registration, PCT filing and localization support" data-ja="国際的なIPポートフォリオ戦略、海外登録、PCT出願およびローカライズサポート">국제 IP 포트폴리오 전략, 해외 등록, PCT 출원 및 현지화 지원</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="expertise" id="expertise">
+        <div class="expertise-container">
+            <h2 class="section-title" data-ko="전문 분야" data-en="Areas of Expertise" data-ja="専門分野">Areas of Expertise</h2>
+            <div class="expertise-grid">
+                <div class="expertise-item">
+                    <h4 data-ko="정보통신 기술" data-en="Information & Communications Technology" data-ja="情報通信技術">Information & Communications Technology</h4>
+                    <p data-ko="소프트웨어, 반도체, AI, 블록체인, 클라우드 기술 관련 특허 전략, 라이센싱 계약 및 분쟁 해결" data-en="Patent strategy, licensing and dispute resolution for software, semiconductors, AI, blockchain and cloud technology" data-ja="ソフトウェア、半導体、AI、ブロックチェーン、クラウド技術に関連する特許戦略、ライセンス契約および紛争解決">소프트웨어, 반도체, AI, 블록체인, 클라우드 기술 관련 특허 전략, 라이센싱 계약 및 분쟁 해결</p>
+                </div>
+                <div class="expertise-item">
+                    <h4 data-ko="바이오/제약" data-en="Biotechnology & Pharmaceuticals" data-ja="バイオテクノロジー&医薬品">Biotechnology & Pharmaceuticals</h4>
+                    <p data-ko="신약 개발, 바이오 신소재 관련 특허 보호, 규제 대응 및 의약품 라이센싱 전략" data-en="Patent protection for new drug development and bio-new materials, regulatory response and pharmaceutical licensing strategy" data-ja="新薬開発およびバイオ新素材に関連する特許保護、規制対応および医薬品ライセンス戦略">신약 개발, 바이오 신소재 관련 특허 보호, 규제 대응 및 의약품 라이센싱 전략</p>
+                </div>
+                <div class="expertise-item">
+                    <h4 data-ko="화학/신소재" data-en="Chemical & Materials" data-ja="化学&新素材">Chemical & Materials</h4>
+                    <p data-ko="화학 물질, 신소재, 나노 기술 관련 특허 전략, 포트폴리오 관리 및 침해 분석" data-en="Patent strategy, portfolio management and infringement analysis for chemicals, new materials and nanotechnology" data-ja="化学物質、新素材、ナノテクノロジーに関連する特許戦略、ポートフォリオ管理および侵害分析">화학 물질, 신소재, 나노 기술 관련 특허 전략, 포트폴리오 관리 및 침해 분석</p>
+                </div>
+                <div class="expertise-item">
+                    <h4 data-ko="기계/물리" data-en="Mechanical Engineering" data-ja="機械工学">Mechanical Engineering</h4>
+                    <p data-ko="기계 장치, 로봇, 제조 기술 관련 특허 보호, 디자인 권 및 기술 이전" data-en="Patent protection for mechanical devices, robots and manufacturing technology, design rights and technology transfer" data-ja="機械装置、ロボット、製造技術に関連する特許保護、デザイン権および技術移転">기계 장치, 로봇, 제조 기술 관련 특허 보호, 디자인 권 및 기술 이전</p>
+                </div>
+                <div class="expertise-item">
+                    <h4 data-ko="디자인/브랜딩" data-en="Design & Branding" data-ja="デザイン&ブランディング">Design & Branding</h4>
+                    <p data-ko="디자인 권, 상표, 저작권을 통한 브랜드 가치 창출 및 상품 외관 보호" data-en="Brand value creation and product appearance protection through design rights, trademarks and copyrights" data-ja="デザイン権、商標、著作権を通じたブランド価値の創出および製品外観の保護">디자인 권, 상표, 저작권을 통한 브랜드 가치 창출 및 상품 외관 보호</p>
+                </div>
+                <div class="expertise-item">
+                    <h4 data-ko="엔터테인먼트/미디어" data-en="Entertainment & Media" data-ja="エンターテインメント&メディア">Entertainment & Media</h4>
+                    <p data-ko="영상콘텐츠, 음악, 출판, 게임 등 미디어 IP 관리, 계약 및 라이센싱" data-en="Media IP management, contracts and licensing for video content, music, publishing and games" data-ja="ビデオコンテンツ、音楽、出版、ゲームなどのメディアIP管理、契約およびライセンシング">영상콘텐츠, 음악, 출판, 게임 등 미디어 IP 관리, 계약 및 라이센싱</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team" id="team">
+        <div class="team-container">
+            <h2 class="section-title" data-ko="주요 파트너 및 전문가" data-en="Key Partners & Experts" data-ja="主要パートナーおよび専門家">Key Partners & Experts</h2>
+            
+            <div class="search-container">
+                <input type="text" class="search-input" id="search-input" placeholder="검색..." data-ko-placeholder="검색..." data-en-placeholder="Search..." data-ja-placeholder="検索...">
+                <button class="search-clear" id="search-clear" style="display: none;">✕</button>
+            </div>
+
+            <div class="team-grid" id="team-grid">
+                <div class="team-member" data-name="Young-Phil Lee" data-specialty="Patent">
+                    <div class="member-avatar">YP</div>
+                    <h4>Young-Phil Lee</h4>
+                    <p data-ko="설립자 겸 대표변리사" data-en="Founder & Managing Partner" data-ja="創設者兼代表弁理士">설립자 겸 대표변리사</p>
+                </div>
+                <div class="team-member" data-name="Mock Partners" data-specialty="Patent">
+                    <div class="member-avatar">MP</div>
+                    <h4>Mock Partners</h4>
+                    <p data-ko="파트너 변호사" data-en="Partner Attorneys" data-ja="パートナー弁護士">파트너 변호사</p>
+                </div>
+                <div class="team-member" data-name="IP Strategy Team" data-specialty="Trademark">
+                    <div class="member-avatar">ST</div>
+                    <h4>IP Strategy Team</h4>
+                    <p data-ko="지식재산권 전략팀" data-en="IP Strategy Team" data-ja="知的財産権戦略チーム">지식재산권 전략팀</p>
+                </div>
+                <div class="team-member" data-name="Patent Division" data-specialty="Patent">
+                    <div class="member-avatar">PD</div>
+                    <h4>Patent Division</h4>
+                    <p data-ko="특허 담당팀" data-en="Patent Division" data-ja="特許部門">특허 담당팀</p>
+                </div>
+                <div class="team-member" data-name="Trademark Division" data-specialty="Trademark">
+                    <div class="member-avatar">TD</div>
+                    <h4>Trademark Division</h4>
+                    <p data-ko="상표 담당팀" data-en="Trademark Division" data-ja="商標部門">상표 담당팀</p>
+                </div>
+                <div class="team-member" data-name="Copyright Team" data-specialty="Copyright">
+                    <div class="member-avatar">CD</div>
+                    <h4>Copyright Team</h4>
+                    <p data-ko="저작권 담당팀" data-en="Copyright Team" data-ja="著作権チーム">저작권 담당팀</p>
+                </div>
+                <div class="team-member" data-name="Design Team" data-specialty="Design">
+                    <div class="member-avatar">DG</div>
+                    <h4>Design Team</h4>
+                    <p data-ko="디자인 담당팀" data-en="Design Team" data-ja="デザインチーム">디자인 담당팀</p>
+                </div>
+                <div class="team-member" data-name="International Team" data-specialty="Global">
+                    <div class="member-avatar">IN</div>
+                    <h4>International Team</h4>
+                    <p data-ko="국제 담당팀" data-en="International Team" data-ja="国際チーム">국제 담당팀</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" style="padding: 100px 40px;" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title" data-ko="연락처" data-en="Contact Us" data-ja="お問い合わせ">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-ko="연락처" data-en="Get in Touch" data-ja="お問い合わせ">연락처</h3>
+                    <div class="contact-item">
+                        <label data-ko="주소" data-en="Address" data-ja="住所">주소</label>
+                        <p>서울특별시 강남구 언주로 30길 13, 12층<br>(도곡동, 대림아크로텔) 06292</p>
+                    </div>
+                    <div class="contact-item">
+                        <label data-ko="전화" data-en="Phone" data-ja="電話">전화</label>
+                        <p>Tel. 02-588-8585</p>
+                    </div>
+                    <div class="contact-item">
+                        <label data-ko="팩스" data-en="Fax" data-ja="ファックス">팩스</label>
+                        <p>02-588-8586 / 02-588-8547 / 02-588-8548</p>
+                    </div>
+                    <div class="contact-item">
+                        <label data-ko="대표" data-en="Representative" data-ja="代表">대표</label>
+                        <p data-ko="이영필" data-en="Young-Phil Lee" data-ja="イ・ヨンピル">Young-Phil Lee (이영필)</p>
+                    </div>
+                    <div class="contact-item">
+                        <label data-ko="규모" data-en="Size" data-ja="規模">규모</label>
+                        <p data-ko="430명 이상의 전문가, 210명 이상의 IP 변호사" data-en="430+ Professionals, 210+ IP Attorneys" data-ja="430人以上の専門家、210人以上のIP弁護士">430명 이상의 전문가, 210명 이상의 IP 변호사</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="이름" data-ko-placeholder="이름" data-en-placeholder="Your Name" data-ja-placeholder="お名前" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="이메일" data-ko-placeholder="이메일" data-en-placeholder="Your Email" data-ja-placeholder="メール" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="제목" data-ko-placeholder="제목" data-en-placeholder="Subject" data-ja-placeholder="件名" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="메시지" data-ko-placeholder="메시지" data-en-placeholder="Your Message" data-ja-placeholder="メッセージ" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" data-ko="전송" data-en="Send Message" data-ja="送信">전송</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4 data-ko="서비스" data-en="Services" data-ja="サービス">서비스</h4>
+                <ul>
+                    <li><a href="#services" data-ko="특허" data-en="Patent" data-ja="特許">특허</a></li>
+                    <li><a href="#services" data-ko="상표" data-en="Trademark" data-ja="商標">상표</a></li>
+                    <li><a href="#services" data-ko="저작권" data-en="Copyright" data-ja="著作権">저작권</a></li>
+                    <li><a href="#services" data-ko="디자인" data-en="Design" data-ja="デザイン">디자인</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-ko="회사" data-en="Company" data-ja="会社">회사</h4>
+                <ul>
+                    <li><a href="#about" data-ko="소개" data-en="About Us" data-ja="概要">소개</a></li>
+                    <li><a href="#team" data-ko="팀" data-en="Our Team" data-ja="チーム">팀</a></li>
+                    <li><a href="#expertise" data-ko="전문분야" data-en="Expertise" data-ja="専門分野">전문분야</a></li>
+                    <li><a href="#contact" data-ko="연락처" data-en="Contact" data-ja="お問い合わせ">연락처</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-ko="법적" data-en="Legal" data-ja="法的">법적</h4>
+                <ul>
+                    <li><a href="#" data-ko="개인정보처리방침" data-en="Privacy Policy" data-ja="プライバシーポリシー">개인정보처리방침</a></li>
+                    <li><a href="#" data-ko="이용약관" data-en="Terms of Service" data-ja="利用規約">이용약관</a></li>
+                    <li><a href="#" data-ko="면책조항" data-en="Disclaimer" data-ja="免責事項">면책조항</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-ko="팔로우" data-en="Follow" data-ja="フォロー">팔로우</h4>
+                <ul>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p data-ko="© 2026 Lee & Mock IP. 모든 권리 보유." data-en="© 2026 Lee & Mock IP. All Rights Reserved." data-ja="© 2026 Lee & Mock IP. すべての権利を保有。">© 2026 Lee & Mock IP. 모든 권리 보유.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'ko';
+
+        // 언어 변경 함수
+        function changeLanguage(lang) {
+            currentLang = lang;
+            
+            // 버튼 활성화
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+
+            // 동적 텍스트 업데이트
+            document.querySelectorAll('[data-ko], [data-en], [data-ja]').forEach(el => {
+                const attr = `data-${lang}`;
+                if (el.hasAttribute(attr)) {
+                    el.textContent = el.getAttribute(attr);
+                }
+            });
+
+            // 플레이스홀더 업데이트
+            document.querySelectorAll('[data-ko-placeholder]').forEach(el => {
+                const attr = `data-${lang}-placeholder`;
+                if (el.hasAttribute(attr)) {
+                    el.placeholder = el.getAttribute(attr);
+                }
+            });
+        }
+
+        // 언어 버튼 이벤트
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                changeLanguage(btn.dataset.lang);
+            });
+        });
+
+        // 팀 검색 기능
+        const searchInput = document.getElementById('search-input');
+        const searchClear = document.getElementById('search-clear');
+        const teamMembers = document.querySelectorAll('.team-member');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            searchClear.style.display = searchTerm ? 'block' : 'none';
+
+            teamMembers.forEach(member => {
+                const name = member.dataset.name.toLowerCase();
+                const specialty = member.dataset.specialty.toLowerCase();
+                
+                if (name.includes(searchTerm) || specialty.includes(searchTerm)) {
+                    member.classList.remove('hidden');
+                } else {
+                    member.classList.add('hidden');
+                }
+            });
+        });
+
+        searchClear.addEventListener('click', () => {
+            searchInput.value = '';
+            searchClear.style.display = 'none';
+            teamMembers.forEach(member => member.classList.remove('hidden'));
+            searchInput.focus();
+        });
+
+        // 초기 로드
+        changeLanguage('ko');
+    </script>
+</body>
+</html>
